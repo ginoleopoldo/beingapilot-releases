@@ -18,7 +18,7 @@ in-flight events verified against the simulator, a logbook and a career that gro
 - [Requirements](#requirements)
 - [Install](#install)
 - [First launch](#first-launch)
-- [Recommended settings](#recommended-settings)
+- [Real schedules: get your free API keys](#real-schedules-get-your-free-api-keys)
 - [How a flight works](#how-a-flight-works)
 - [MSFS toolbar panel and widget](#msfs-toolbar-panel-and-widget)
 - [iPad, tablet or second PC](#ipad-tablet-or-second-pc)
@@ -70,18 +70,53 @@ the app from an iPad or another PC; otherwise you can cancel.
 
 No sim at hand? Try everything with **Demo flight** in the briefing.
 
-## Recommended settings
+## Real schedules: get your free API keys
 
-In the app, **Settings**:
+Being a Pilot shows **real departures and arrivals** using one of two free services. You need at least one;
+with both, AeroDataBox is used first and OpenSky takes over when the AeroDataBox monthly quota runs out.
+Without either, the app shows a plausible network for each airline, clearly marked as *without real schedules*.
 
-| What | Why | Where to get it |
+| | AeroDataBox | OpenSky Network |
 |---|---|---|
-| **AeroDataBox key** | Real routes, schedules and aircraft for departures | [RapidAPI](https://rapidapi.com/aedbx-aedbx/api/aerodatabox): sign up, subscribe to the free *Basic* plan, copy the `X-RapidAPI-Key` |
-| **SimBrief Pilot ID** | Route, level, weights, passengers, cargo and fuel imported automatically | [SimBrief](https://www.simbrief.com) → Account Settings → *Pilot ID* |
+| What you get | Today's scheduled flights, aircraft type, gates | Flights that really departed on the same weekday **last week**, shown as today's schedule. No gates |
+| Coverage | Worldwide | Best in Europe and North America |
+| Cost | Free *Basic* plan with a monthly request quota (paid plans available) | Free account |
+| In the app | **Settings → AeroDataBox key (RapidAPI)** | **Settings → OpenSky Network · client_id / client_secret** |
 
-Without an AeroDataBox key the app shows a plausible network for each airline, clearly marked as *without real schedules*.
+Your keys are stored only on your PC and sent only to that service.
 
-Units (kg/lb, fuel in kg/lb/litres, hPa/inHg) and event probability are also in Settings.
+### AeroDataBox (via RapidAPI)
+
+1. Go to **[AeroDataBox on RapidAPI](https://rapidapi.com/aedbx-aedbx/api/aerodatabox)** and **Sign Up** (free; Google or GitHub login works).
+2. Open the **Pricing** tab and **Subscribe** to the **Basic** plan (free). Check the monthly quota shown there.
+3. Go back to the **Endpoints** tab. In the code panel on the right, copy the value of **`X-RapidAPI-Key`**.
+4. In Being a Pilot: **Settings → AeroDataBox key (RapidAPI)**, paste it.
+5. Open **Flights & schedules**: real departures appear. Settings also shows how many requests you used this month from this PC.
+
+If the app says *"AeroDataBox key invalid or not subscribed to the API"*, the key is right but the Basic plan
+subscription (step 2) is missing.
+
+### OpenSky Network
+
+1. Create a free account at **[opensky-network.org](https://opensky-network.org)** (*Sign up*, top right) and confirm your e-mail.
+2. Log in and open your **[Account page](https://opensky-network.org/my-opensky/account)**.
+3. In the **API client** section, create a new client. You get a **`client_id`** and a **`client_secret`**
+   (you can also download them as `credentials.json`). Keep the secret private.
+4. In Being a Pilot: **Settings → OpenSky Network · client_id** and **client_secret**, paste both,
+   then press **Test OpenSky**: you should see *"OpenSky credentials valid"*.
+
+Since March 2026 OpenSky only accepts these API client credentials: your website username and password won't work here.
+Use is subject to [OpenSky's terms of use](https://opensky-network.org/about/terms-of-use).
+
+### SimBrief (recommended)
+
+With your **SimBrief Pilot ID**, route, flight level, weights, passengers, cargo and fuel are imported automatically.
+Find it on **[simbrief.com](https://www.simbrief.com)** → *Account Settings* → **Pilot ID** (a number),
+then paste it in **Settings → SimBrief Pilot ID (or username)**.
+
+### Other settings
+
+Units (kg/lb, fuel in kg/lb/litres, hPa/inHg), event probability and language are also in **Settings**.
 
 ## How a flight works
 
@@ -126,7 +161,7 @@ The app checks for new versions at start-up, downloads them in the background an
 | The app doesn't see MSFS | Start the flight and wait at the gate for a few seconds. Check the status at the top right; **Simulator** page shows details. |
 | No toolbar icon in MSFS 2024 | Restart the flight (panels load at flight start). Check the toolbar settings wheel. With many add-ons in Community, try with fewer. |
 | Panel installation failed | Close MSFS and retry from **Simulator → Install or update the MSFS 2024 panel**. |
-| No real schedules | Add the AeroDataBox key in Settings (free plan). |
+| No real schedules | Add an AeroDataBox key or OpenSky credentials: see [Real schedules](#real-schedules-get-your-free-api-keys). |
 | SmartScreen blocks the installer | **More info → Run anyway**. |
 
 ## Bugs and requests
@@ -142,9 +177,9 @@ Search existing issues first and add a 👍 to the ones you care about: it's how
 ## Privacy
 
 - No account, no tracking. Career and flights stay on your PC.
-- Your AeroDataBox key and SimBrief ID are stored locally and sent only to those services.
+- Your AeroDataBox key, OpenSky credentials and SimBrief ID are stored locally and sent only to those services.
 - The app contacts public services for data: aviationweather.gov (weather), SimBrief, AeroDataBox,
-  OurAirports (airports and runways), VATSIM and IVAO (online ATC), GitHub (updates).
+  OpenSky Network, OurAirports (airports and runways), VATSIM and IVAO (online ATC), GitHub (updates).
 
 ---
 
