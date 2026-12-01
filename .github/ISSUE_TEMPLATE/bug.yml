@@ -1,0 +1,35 @@
+name: Bug
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Menu "?" in the app (e.g. 0.1.0)
+    validations:
+      required: true
+  - type: dropdown
+    id: sim
+    attributes:
+      label: Simulator
+      options: [MSFS 2024, MSFS 2020, Not relevant]
+    validations:
+      required: true
+  - type: input
+    id: aircraft
+    attributes:
+      label: Aircraft and add-ons
+      description: e.g. Fenix A320, GSX Pro, flying on VATSIM
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report file
+      description: Drag here the file saved by "Report a problem" (File → Open data folder → beta-reports) or screenshots.
