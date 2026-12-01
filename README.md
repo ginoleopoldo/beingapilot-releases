@@ -33,7 +33,7 @@ in-flight events verified against the simulator, a logbook and a career that gro
 | | |
 |---|---|
 | **Two careers** | *Airline pilot*: get hired, fly your airline's routes, pass checks, climb from Junior First Officer to Captain and apply to bigger airlines. *Freelance*: any airport, any real flight, any airline. |
-| **Real flights** | 118 airlines, real departures and arrivals, the aircraft actually operating the route shown as *recommended*. Fly whatever aircraft you like. |
+| **Real flights** | 1,070 airlines and 581 airports, real departures and arrivals, the aircraft actually operating the route shown as *recommended*. Fly whatever aircraft you like. |
 | **Briefing** | SimBrief flight plan pre-filled in one click and imported automatically. METAR/TAF, NOTAM, gate. |
 | **Weather & ATC finder** | Airports ranked by how challenging their weather is right now (wind, gusts, low visibility, storms, snow), with online VATSIM and IVAO controllers. |
 | **Events** | At most one per flight, always resolved within 30 minutes: cabin, ground ops, cargo, weather, airspace. Your choices are checked in the sim (descend, divert, hold, slow down…). No failures the sim can't show, unless you enable them. |
