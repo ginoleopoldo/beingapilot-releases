@@ -2,41 +2,151 @@
 
 *From First Officer to Captain, one real flight at a time.*
 
-**An airline pilot career for Microsoft Flight Simulator 2020 / 2024.**
-Real airlines and callsigns, real schedules and routes, SimBrief briefing, live METAR/TAF,
-real-time events checked against the sim, logbook and career progression.
+An airline pilot career for **Microsoft Flight Simulator 2020 / 2024**, passenger and cargo.
+Real airlines with their ATC callsigns, real schedules and routes, SimBrief briefing, live weather,
+in-flight events verified against the simulator, a logbook and a career that grows with you.
 
-*Carriera da pilota di linea per MSFS 2020 / 2024. Questa pagina è in inglese; le richieste si possono scrivere anche in italiano.*
+*La guida è in inglese. Richieste e segnalazioni si possono scrivere anche in italiano.*
 
-## Download
+**[⬇ Download the latest version](../../releases/latest)** · [Report a bug](../../issues/new?template=bug.yml) · [Send a request](../../issues/new?template=request.yml)
 
-➡ **[Latest release](../../releases/latest)** → `BeingAPilot-Setup-x.y.z.exe`
+---
 
-- Windows 10 / 11, 64-bit. No other software needed.
-- The app updates itself: new versions are downloaded in the background and installed when you close it — never during a flight.
-- **Windows SmartScreen** may warn that the publisher is unknown (the installer is not code-signed yet):
-  click *More info → Run anyway*.
-- On first launch Windows may ask to allow network access: this lets you open the app on an iPad or a second PC on the same Wi-Fi.
+## Contents
+
+- [What you get](#what-you-get)
+- [Requirements](#requirements)
+- [Install](#install)
+- [First launch](#first-launch)
+- [Recommended settings](#recommended-settings)
+- [How a flight works](#how-a-flight-works)
+- [MSFS toolbar panel and widget](#msfs-toolbar-panel-and-widget)
+- [iPad, tablet or second PC](#ipad-tablet-or-second-pc)
+- [Updates](#updates)
+- [Your data and backups](#your-data-and-backups)
+- [Troubleshooting](#troubleshooting)
+- [Bugs and requests](#bugs-and-requests)
+- [Privacy](#privacy)
+
+## What you get
+
+| | |
+|---|---|
+| **Two careers** | *Airline pilot*: get hired, fly your airline's routes, pass checks, climb from Junior First Officer to Captain and apply to bigger airlines. *Freelance*: any airport, any real flight, any airline. |
+| **Real flights** | 118 airlines, real departures and arrivals, the aircraft actually operating the route shown as *recommended*. Fly whatever aircraft you like. |
+| **Briefing** | SimBrief flight plan pre-filled in one click and imported automatically. METAR/TAF, NOTAM, gate. |
+| **Weather & ATC finder** | Airports ranked by how challenging their weather is right now (wind, gusts, low visibility, storms, snow), with online VATSIM and IVAO controllers. |
+| **Events** | At most one per flight, always resolved within 30 minutes: cabin, ground ops, cargo, weather, airspace. Your choices are checked in the sim (descend, divert, hold, slow down…). No failures the sim can't show, unless you enable them. |
+| **Scoring** | By the rules of the country you're flying over (FAA, Transport Canada, EASA, ICAO): speed limits, stabilised approach, lights, fuel reserve, landing rate, touchdown zone and centreline. |
+| **GSX Pro** | Detected automatically. The GSX menu can appear in the app and in the in-sim panel. Optional. |
+| **Languages** | English, Italiano, Français, Deutsch, Español. |
+
+## Requirements
+
+- Windows 10 or 11, 64-bit.
+- Microsoft Flight Simulator 2020 or 2024 (Microsoft Store or Steam). The in-sim toolbar panel is for MSFS 2024.
+- Internet connection for schedules, weather and SimBrief.
+- Nothing else to install.
+
+## Install
+
+1. Download `BeingAPilot-Setup-x.y.z.exe` from the [latest release](../../releases/latest).
+2. Run it. No administrator rights needed; you can choose the folder.
+3. **Windows SmartScreen** may say *"Windows protected your PC"* because the installer is not code-signed yet.
+   Click **More info → Run anyway**.
+4. Open **Being a Pilot** from the desktop or the Start menu.
+
+The first time, Windows may ask to allow network access. Allow it on *private networks* if you want to use
+the app from an iPad or another PC; otherwise you can cancel.
 
 ## First launch
 
-1. Run the installer, then open **Being a Pilot** from the desktop.
-2. If you used the older version with `Avvia Being a Pilot.bat`, the app offers to import your career: point it to that folder.
-3. If MSFS 2024 is installed, the app offers to add its **toolbar panel** to your Community folder.
-4. Start MSFS and load your aircraft at the gate. The connection status is shown top right.
+1. **Coming from the old version** (`Avvia Being a Pilot.bat`)? The app offers to import your career:
+   point it to that folder. Career, backups and recorded flights are copied; the old folder is left untouched.
+   You can do it later from **File → Import data from the .bat version**.
+2. **MSFS 2024 installed?** The app offers to add its toolbar panel to your Community folder.
+3. Create your pilot, choose airline or freelance, pick your first airline.
+4. Start MSFS and load your aircraft at the gate. The connection status is shown at the top right of the app.
 
-Your career, backups and recorded flights are stored in `%APPDATA%\Being a Pilot\data`
-(menu *File → Open data folder*). Uninstalling the app does not delete them.
+No sim at hand? Try everything with **Demo flight** in the briefing.
 
-## Requests and bug reports
+## Recommended settings
+
+In the app, **Settings**:
+
+| What | Why | Where to get it |
+|---|---|---|
+| **AeroDataBox key** | Real routes, schedules and aircraft for departures | [RapidAPI](https://rapidapi.com/aedbx-aedbx/api/aerodatabox): sign up, subscribe to the free *Basic* plan, copy the `X-RapidAPI-Key` |
+| **SimBrief Pilot ID** | Route, level, weights, passengers, cargo and fuel imported automatically | [SimBrief](https://www.simbrief.com) → Account Settings → *Pilot ID* |
+
+Without an AeroDataBox key the app shows a plausible network for each airline, clearly marked as *without real schedules*.
+
+Units (kg/lb, fuel in kg/lb/litres, hPa/inHg) and event probability are also in Settings.
+
+## How a flight works
+
+1. **Flights & schedules**: pick a real departure from your airport.
+2. **Briefing**: *Generate plan with SimBrief* opens SimBrief pre-filled. Press *Generate Flight* there: the app imports the OFP by itself.
+3. **Start flight**: tracking begins when you leave the gate (engines on, brakes released).
+4. **In flight**: an event may come up. Choose what to do; if it needs an action, the app checks it in the sim.
+5. **At the gate**: parking brake set or engines off, and the flight is scored.
+
+Hours, reputation and checks move you up the ranks and open applications to larger airlines.
+
+## MSFS toolbar panel and widget
+
+- **In MSFS 2024**: open *Being a Pilot* from the toolbar. Flight status, events with their choices,
+  countdown, load, fuel, METAR/TAF. Install or update it any time from **Simulator → Install or update the MSFS 2024 panel**.
+  If you don't see the icon, check the toolbar settings wheel; MSFS shows about 13 icons at most.
+- **On a second monitor**: **View → Widget window** (F9), always on top.
+
+The app must stay open while you fly: it runs the flight logic.
+
+## iPad, tablet or second PC
+
+**Simulator → Open the app on an iPad or another PC** shows the address to type in the device's browser
+(same Wi-Fi). The PC running MSFS remains the one in control.
+
+## Updates
+
+The app checks for new versions at start-up, downloads them in the background and installs them
+**when you close it**, never during a flight. You can restart right away when asked, or check manually from **? → Check for updates**.
+
+## Your data and backups
+
+- Everything is stored on your PC in `%APPDATA%\Being a Pilot\data` (**File → Open data folder**).
+- The app keeps automatic backups (the last 60). **Settings → Export backup** saves a `.bapbackup` file you can move to another PC.
+- Uninstalling the app does **not** delete your career.
+
+## Troubleshooting
+
+| Problem | Try this |
+|---|---|
+| *"The Being a Pilot bridge is already running"* | Close the black window of the old `Avvia Being a Pilot.bat`, then press **Retry**. |
+| The app doesn't see MSFS | Start the flight and wait at the gate for a few seconds. Check the status at the top right; **Simulator** page shows details. |
+| No toolbar icon in MSFS 2024 | Restart the flight (panels load at flight start). Check the toolbar settings wheel. With many add-ons in Community, try with fewer. |
+| Panel installation failed | Close MSFS and retry from **Simulator → Install or update the MSFS 2024 panel**. |
+| No real schedules | Add the AeroDataBox key in Settings (free plan). |
+| SmartScreen blocks the installer | **More info → Run anyway**. |
+
+## Bugs and requests
 
 Use **[Issues](../../issues/new/choose)**:
 
-- **Bug** — something doesn't work. The in-app *Report a problem* button saves a report file you can attach.
-- **Request** — an idea, an airline, an airport, an improvement.
+- **Bug**: something doesn't work. The in-app *Report a problem* button saves a report file
+  (in the data folder, `beta-reports`): attach it, it helps a lot.
+- **Request**: an idea, an airline, an airport, an improvement.
 
-Please search existing issues first and add a 👍 to the ones you care about: it's how requests get prioritised.
+Search existing issues first and add a 👍 to the ones you care about: it's how requests get prioritised.
 
-## Source code
+## Privacy
 
-The source code is private. This repository hosts releases, bug reports and requests only.
+- No account, no tracking. Career and flights stay on your PC.
+- Your AeroDataBox key and SimBrief ID are stored locally and sent only to those services.
+- The app contacts public services for data: aviationweather.gov (weather), SimBrief, AeroDataBox,
+  OurAirports (airports and runways), VATSIM and IVAO (online ATC), GitHub (updates).
+
+---
+
+Being a Pilot is an independent project, not affiliated with Microsoft, Asobo, SimBrief, VATSIM or IVAO.
+The source code is private; this repository hosts releases, bug reports and requests.
