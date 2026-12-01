@@ -1,0 +1,18 @@
+name: Request
+description: An idea, an airline, an airport or an improvement
+labels: [request]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Career and ranks, Airlines and routes, Briefing and weather, Events, Flight scoring, MSFS panel / widget, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your request
+      description: What you'd like, and why it would make the career more realistic or more fun.
+    validations:
+      required: true
