@@ -2,79 +2,155 @@ BEING A PILOT - END USER LICENSE AGREEMENT (EULA)
 
 Copyright (c) 2026 Gino Leopoldo Patrassi. All rights reserved.
 
-Please read this agreement before installing or using Being a Pilot (the
-"Software"). By installing, copying or using the Software you agree to these
-terms. If you do not agree, do not install or use the Software.
+This End User License Agreement ("Agreement") is between you and Gino Leopoldo
+Patrassi, Padova, Italy (the "Author"). It governs Being a Pilot, including its
+installer, desktop application, web interface, Microsoft Flight Simulator
+toolbar panel, updates and documentation (together, the "Software").
 
-1. LICENSE
-   The Software is licensed, not sold. The author grants you a free, personal,
-   non-exclusive, non-transferable and revocable license to install and use the
-   Software on computers you own or control, for your own non-commercial use.
+By installing, copying or using the Software you accept this Agreement. If you
+do not accept it, do not install or use the Software.
 
-2. RESTRICTIONS
-   Unless the author has given you written permission, you may not:
-   a) copy, share, upload, mirror or redistribute the Software, its installer
-      or any part of it, on any website, file-sharing service, store or medium.
-      Always link to the official download page instead;
-   b) sell, rent, lease, sublicense or otherwise make the Software available to
-      third parties, for free or for a fee, or bundle it with other products;
+1. DEFINITIONS
+   "Game Logic" means the rules, models, algorithms, formulas, parameters,
+   tables, weightings, thresholds and workflows developed by the Author and
+   implemented in the Software, including career progression, ranks and
+   seniority, reputation and earnings, flight evaluation and scoring, duty
+   and rest rules, rosters, schedule and route generation, return-flight
+   bonuses, random events and failures, weather and operational penalties,
+   and the way these elements interact.
+   "Content" means texts, translations, messages, names, graphics, icons,
+   layouts, screens, user interface, sounds and documentation of the Software.
+   "Databases" means the airport, airline, fleet, route and other data sets as
+   selected, arranged, corrected and compiled by the Author in the Software.
+
+2. LICENSE
+   The Software is licensed, not sold. The Author grants you a free, personal,
+   non-exclusive, non-transferable, non-sublicensable and revocable license to
+   install and use the Software on computers you own or control, only through
+   its normal user interface and only for your own private, non-commercial
+   flight simulation. Any other use requires the Author's prior written
+   consent.
+
+3. RESTRICTIONS
+   Except where applicable law expressly allows it despite this Agreement,
+   you may not, and may not help or allow anyone else to:
+   a) copy, upload, mirror, share or redistribute the Software, its installer
+      or any part of it, on any website, file-sharing service, store or
+      medium. Always link to the official download page instead;
+   b) sell, rent, lease, lend, sublicense, bundle or otherwise make the
+      Software available to third parties, for free or for a fee;
    c) decompile, disassemble, reverse engineer, unpack or extract the
-      application archive, or otherwise try to obtain the source code, except
-      to the extent that applicable law expressly permits it despite this
-      limitation;
-   d) modify, translate, adapt or create derivative works of the Software,
-      including its toolbar panel for Microsoft Flight Simulator;
-   e) remove or alter any copyright notice, trademark or this agreement;
-   f) use the Software, or data obtained through it, for commercial purposes
-      or for training or operating commercial services.
+      application archive, read or copy the source code, or bypass any
+      technical measure of the Software;
+   d) modify, translate, adapt, patch or create derivative works of the
+      Software or of any of its parts, including the toolbar panel;
+   e) reproduce, reimplement, port or imitate the Game Logic, the Content or
+      the look and feel of the Software, in whole or in substantial part, in
+      any other software, add-on, service, website or product, or use the
+      Software or any knowledge obtained from it to design, develop, train,
+      test or market a product or service that competes with it;
+   f) extract, copy, export, scrape or reuse the Databases or substantial
+      parts of them, or repeatedly extract insubstantial parts, by any means,
+      including automated tools, bots, scripts or interception of the
+      Software's local interface or network traffic;
+   g) access the Software's local server, API or files with tools other than
+      the Software itself, except the companion devices and widgets the
+      Software officially supports;
+   h) use the Software, its output or its Databases to train, fine-tune or
+      feed artificial intelligence or machine learning systems;
+   i) use the Software for commercial purposes, including paid streaming
+      sponsorships that present it as your own product, paid training,
+      virtual airline services sold to others or public events, without
+      written permission (non-commercial streaming and videos of your own
+      gameplay are allowed, provided you credit "Being a Pilot");
+   j) remove, hide or alter any copyright notice, trademark, credit or this
+      Agreement.
+   Nothing in this Agreement restricts rights that cannot be waived by
+   contract under applicable law, including the rights of a lawful user
+   under articles 64-ter and 64-quater of Italian Law 633/1941 (EU Directive
+   2009/24/EC). Information obtained under those rights may be used only for
+   the purposes allowed by those articles, and never to create a program
+   substantially similar in its expression.
 
-3. OWNERSHIP
-   The Software, including its code, design, texts, translations, data
-   compilations and graphics, is the property of the author and is protected
-   by copyright law. All rights not expressly granted are reserved.
+4. INTELLECTUAL PROPERTY AND CONFIDENTIALITY
+   The Software, its source and object code, Game Logic, Content and Databases
+   are the exclusive property of the Author and are protected by copyright,
+   by the database right, by trade secret law (articles 98-99 of the Italian
+   Industrial Property Code) and by the rules on unfair competition. The
+   Game Logic and the source code are confidential trade secrets of the
+   Author: you agree not to disclose or publish any part of them that you
+   obtain beyond what is visible through normal use.
+   "Being a Pilot", its logo and the related names and graphics are
+   distinctive signs of the Author. You may not use them, or confusingly
+   similar signs, for any product, service, domain, account or business
+   without written permission, except to refer truthfully to the Software.
+   All rights not expressly granted are reserved.
 
-4. THIRD-PARTY COMPONENTS AND SERVICES
+5. YOUR DATA AND FEEDBACK
+   Your career data stays on your computer and remains yours. If you send
+   ideas, suggestions, bug reports or other feedback, you grant the Author a
+   free, perpetual, worldwide and irrevocable right to use them in any way,
+   without obligation to you.
+
+6. THIRD-PARTY COMPONENTS AND SERVICES
    The Software includes open-source components (such as Electron, Node.js and
-   other libraries) that remain under their own licenses, and uses data from
-   public sources such as OurAirports and Wikidata under their own terms.
-   Nothing in this agreement limits your rights under those licenses.
-   Online services you choose to connect (for example AeroDataBox, OpenSky
-   Network, SimBrief, VATSIM, IVAO) are provided by third parties under their
-   own terms; you are responsible for complying with them and for your own API
-   keys.
+   other libraries) that remain under their own licenses, and public data
+   (such as OurAirports and Wikidata) under their own terms. Nothing in this
+   Agreement limits your rights under those licenses; the restrictions above
+   apply to the Author's own work. Online services you choose to connect (for
+   example AeroDataBox, OpenSky Network, SimBrief, VATSIM, IVAO) are provided
+   by third parties under their own terms; you are responsible for complying
+   with them and for your own API keys.
 
-5. NOT FOR REAL-WORLD AVIATION
-   The Software is for entertainment and flight simulation only. It must not be
-   used for real-world flight planning, navigation or any operational purpose.
-   Weather, schedules, airport and airline data may be incomplete or wrong.
+7. NOT FOR REAL-WORLD AVIATION
+   The Software is for entertainment and flight simulation only. It must not
+   be used for real-world flight planning, navigation, training credit or any
+   operational purpose. Weather, schedules, airport and airline data may be
+   incomplete or wrong.
 
-6. NO WARRANTY
-   The Software is provided "AS IS", without warranty of any kind, express or
-   implied, including fitness for a particular purpose and non-infringement.
-   The author does not warrant that it will be error-free or uninterrupted, or
-   that it will work with every simulator version, aircraft or add-on.
+8. NO WARRANTY
+   The Software is provided free of charge, "AS IS" and "AS AVAILABLE",
+   without warranty of any kind, express or implied, including fitness for a
+   particular purpose and non-infringement. The Author does not warrant that
+   it will be error-free or uninterrupted, or that it will work with every
+   simulator version, aircraft or add-on. The Author may change, suspend or
+   discontinue the Software or any feature at any time.
 
-7. LIMITATION OF LIABILITY
-   To the maximum extent permitted by law, the author is not liable for any
+9. LIMITATION OF LIABILITY
+   To the maximum extent permitted by law, the Author is not liable for any
    damages arising from the use or inability to use the Software, including
-   loss of data, simulator files or saved careers. Nothing in this agreement
+   loss of data, simulator files or saved careers. Nothing in this Agreement
    limits liability that cannot be limited under applicable law, including
-   for wilful misconduct or gross negligence.
+   for wilful misconduct or gross negligence (article 1229 of the Italian
+   Civil Code).
 
-8. UPDATES
-   The Software may download and install updates automatically. These terms
-   apply to updates unless they come with a different agreement.
+10. UPDATES
+   The Software may download and install updates automatically. This
+   Agreement applies to updates unless they come with a different agreement.
+   The Author may update this Agreement; the new version applies from the
+   first update that includes it.
 
-9. TERMINATION
-   This license ends automatically if you breach any of its terms. When it
-   ends, you must stop using the Software and delete all copies.
+11. TERMINATION AND REMEDIES
+   This license ends automatically and without notice if you breach any of
+   sections 2, 3 or 4. When it ends, you must stop using the Software and
+   delete all copies. Sections 3, 4, 5, 9, 11 and 12 survive termination.
+   The Author may seek removal of infringing copies, injunctions (including
+   interim relief), damages and any other remedy available under law.
 
-10. GOVERNING LAW
-   This agreement is governed by Italian law. Mandatory consumer protection
-   rules of your country of residence still apply. Any dispute will be handled
-   by the competent courts according to applicable law.
+12. GOVERNING LAW AND JURISDICTION
+   This Agreement is governed by Italian law. For users acting for business
+   or professional purposes, the courts of Padova, Italy have exclusive
+   jurisdiction. For consumers, the mandatory consumer protection rules and
+   the competent court of the consumer's country or place of residence still
+   apply where the law requires it.
 
-11. CONTACT
+13. GENERAL
+   If any provision is held invalid or unenforceable, it applies to the
+   maximum extent permitted and the rest of this Agreement remains in force.
+   Failure to enforce a provision is not a waiver. This Agreement is the
+   entire agreement on the Software. You may not transfer it; the Author may.
+
+14. CONTACT
    Permissions, questions and bug reports:
    https://github.com/ginoleopoldo/beingapilot-releases/issues
 
