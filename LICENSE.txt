@@ -1,0 +1,83 @@
+BEING A PILOT - END USER LICENSE AGREEMENT (EULA)
+
+Copyright (c) 2026 Gino Leopoldo Patrassi. All rights reserved.
+
+Please read this agreement before installing or using Being a Pilot (the
+"Software"). By installing, copying or using the Software you agree to these
+terms. If you do not agree, do not install or use the Software.
+
+1. LICENSE
+   The Software is licensed, not sold. The author grants you a free, personal,
+   non-exclusive, non-transferable and revocable license to install and use the
+   Software on computers you own or control, for your own non-commercial use.
+
+2. RESTRICTIONS
+   Unless the author has given you written permission, you may not:
+   a) copy, share, upload, mirror or redistribute the Software, its installer
+      or any part of it, on any website, file-sharing service, store or medium.
+      Always link to the official download page instead;
+   b) sell, rent, lease, sublicense or otherwise make the Software available to
+      third parties, for free or for a fee, or bundle it with other products;
+   c) decompile, disassemble, reverse engineer, unpack or extract the
+      application archive, or otherwise try to obtain the source code, except
+      to the extent that applicable law expressly permits it despite this
+      limitation;
+   d) modify, translate, adapt or create derivative works of the Software,
+      including its toolbar panel for Microsoft Flight Simulator;
+   e) remove or alter any copyright notice, trademark or this agreement;
+   f) use the Software, or data obtained through it, for commercial purposes
+      or for training or operating commercial services.
+
+3. OWNERSHIP
+   The Software, including its code, design, texts, translations, data
+   compilations and graphics, is the property of the author and is protected
+   by copyright law. All rights not expressly granted are reserved.
+
+4. THIRD-PARTY COMPONENTS AND SERVICES
+   The Software includes open-source components (such as Electron, Node.js and
+   other libraries) that remain under their own licenses, and uses data from
+   public sources such as OurAirports and Wikidata under their own terms.
+   Nothing in this agreement limits your rights under those licenses.
+   Online services you choose to connect (for example AeroDataBox, OpenSky
+   Network, SimBrief, VATSIM, IVAO) are provided by third parties under their
+   own terms; you are responsible for complying with them and for your own API
+   keys.
+
+5. NOT FOR REAL-WORLD AVIATION
+   The Software is for entertainment and flight simulation only. It must not be
+   used for real-world flight planning, navigation or any operational purpose.
+   Weather, schedules, airport and airline data may be incomplete or wrong.
+
+6. NO WARRANTY
+   The Software is provided "AS IS", without warranty of any kind, express or
+   implied, including fitness for a particular purpose and non-infringement.
+   The author does not warrant that it will be error-free or uninterrupted, or
+   that it will work with every simulator version, aircraft or add-on.
+
+7. LIMITATION OF LIABILITY
+   To the maximum extent permitted by law, the author is not liable for any
+   damages arising from the use or inability to use the Software, including
+   loss of data, simulator files or saved careers. Nothing in this agreement
+   limits liability that cannot be limited under applicable law, including
+   for wilful misconduct or gross negligence.
+
+8. UPDATES
+   The Software may download and install updates automatically. These terms
+   apply to updates unless they come with a different agreement.
+
+9. TERMINATION
+   This license ends automatically if you breach any of its terms. When it
+   ends, you must stop using the Software and delete all copies.
+
+10. GOVERNING LAW
+   This agreement is governed by Italian law. Mandatory consumer protection
+   rules of your country of residence still apply. Any dispute will be handled
+   by the competent courts according to applicable law.
+
+11. CONTACT
+   Permissions, questions and bug reports:
+   https://github.com/ginoleopoldo/beingapilot-releases/issues
+
+Being a Pilot is an independent project and is not affiliated with or endorsed
+by Microsoft, Asobo Studio, Navigraph/SimBrief, VATSIM, IVAO or any airline.
+All trademarks belong to their respective owners.

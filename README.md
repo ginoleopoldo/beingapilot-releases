@@ -27,6 +27,7 @@ in-flight events verified against the simulator, a logbook and a career that gro
 - [Troubleshooting](#troubleshooting)
 - [Bugs and requests](#bugs-and-requests)
 - [Privacy](#privacy)
+- [License](#license)
 
 ## What you get
 
@@ -180,6 +181,19 @@ Search existing issues first and add a 👍 to the ones you care about: it's how
 - Your AeroDataBox key, OpenSky credentials and SimBrief ID are stored locally and sent only to those services.
 - The app contacts public services for data: aviationweather.gov (weather), SimBrief, AeroDataBox,
   OpenSky Network, OurAirports (airports and runways), VATSIM and IVAO (online ATC), GitHub (updates).
+
+
+## License
+
+Being a Pilot is **free for personal use**, but it is **not open source**.
+Copyright (c) 2026 Gino Leopoldo Patrassi. All rights reserved.
+
+- Do not re-upload, mirror, share or sell the installer or any part of the app. Link to this page instead.
+- Do not decompile, reverse engineer, unpack or modify the app or its MSFS panel.
+- No warranty. For flight simulation only, never for real-world aviation.
+
+The installer asks you to accept the full [End User License Agreement](LICENSE.txt).
+For permissions, open an issue.
 
 ---
 
