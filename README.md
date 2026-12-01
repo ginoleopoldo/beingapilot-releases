@@ -37,7 +37,7 @@ in-flight events verified against the simulator, a logbook and a career that gro
 | **Real flights** | 1,070 airlines and 581 airports, real departures and arrivals, the aircraft actually operating the route shown as *recommended*. Fly whatever aircraft you like. |
 | **Briefing** | SimBrief flight plan pre-filled in one click and imported automatically. METAR/TAF, NOTAM, gate. |
 | **Weather & ATC finder** | Airports ranked by how challenging their weather is right now (wind, gusts, low visibility, storms, snow), with online VATSIM and IVAO controllers. |
-| **Events** | At most one per flight, always resolved within 30 minutes: cabin, ground ops, cargo, weather, airspace. Your choices are checked in the sim (descend, divert, hold, slow down…). No failures the sim can't show, unless you enable them. |
+| **Events** | At most two per flight, each resolved within 30 minutes: cabin, ground ops, cargo, weather, airspace. Your choices are checked in the sim (descend, divert, hold, slow down…). No failures the sim can't show, unless you enable them. |
 | **Scoring** | By the rules of the country you're flying over (FAA, Transport Canada, EASA, ICAO): speed limits, stabilised approach, lights, fuel reserve, landing rate, touchdown zone and centreline. |
 | **GSX Pro** | Detected automatically. The GSX menu can appear in the app and in the in-sim panel. Optional. |
 | **Languages** | English, Italiano, Français, Deutsch, Español. |
