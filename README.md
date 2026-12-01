@@ -37,8 +37,9 @@ in-flight events verified against the simulator, a logbook and a career that gro
 | **Real flights** | 1,070 airlines and 581 airports, real departures and arrivals, the aircraft actually operating the route shown as *recommended*. Fly whatever aircraft you like. |
 | **Briefing** | SimBrief flight plan pre-filled in one click and imported automatically. METAR/TAF, NOTAM, gate. |
 | **Weather & ATC finder** | Airports ranked by how challenging their weather is right now (wind, gusts, low visibility, storms, snow), with online VATSIM and IVAO controllers. |
-| **Events** | At most two per flight, each resolved within 30 minutes: cabin, ground ops, cargo, weather, airspace. Your choices are checked in the sim (descend, divert, hold, slow down…). No failures the sim can't show, unless you enable them. |
+| **Events** | At most two per flight, each resolved within 30 minutes: cabin, ground ops, cargo, weather, airspace. Your choices are checked in the sim (descend, divert, hold, slow down…). No technical failures of the aircraft. |
 | **Scoring** | By the rules of the country you're flying over (FAA, Transport Canada, EASA, ICAO): speed limits, stabilised approach, lights, fuel reserve, landing rate, touchdown zone and centreline. |
+| **Performance monitor** | What limits your PC in flight (GPU, CPU main thread, VRAM, RAM), FPS, performance by flight phase and targeted advice on which MSFS settings to change, based on your current settings. Read-only: the app never changes your sim settings. |
 | **GSX Pro** | Detected automatically. The GSX menu can appear in the app and in the in-sim panel. Optional. |
 | **Languages** | English, Italiano, Français, Deutsch, Español. |
 
@@ -47,7 +48,7 @@ in-flight events verified against the simulator, a logbook and a career that gro
 - Windows 10 or 11, 64-bit.
 - Microsoft Flight Simulator 2020 or 2024 (Microsoft Store or Steam). The in-sim toolbar panel is for MSFS 2024.
 - Internet connection for schedules, weather and SimBrief.
-- Nothing else to install.
+- Nothing else to install: no FSUIPC, the app talks to MSFS through SimConnect.
 
 ## Install
 
@@ -73,7 +74,7 @@ No sim at hand? Try everything with **Demo flight** in the briefing.
 
 ## Real schedules: get your free API keys
 
-Being a Pilot shows **real departures and arrivals** using one of two free services. You need at least one;
+Being a Pilot shows **real departures and arrivals** using one of two free services. For real schedules you need at least one;
 with both, AeroDataBox is used first and OpenSky takes over when the AeroDataBox monthly quota runs out.
 Without either, the app shows a plausible network for each airline, clearly marked as *without real schedules*.
 
@@ -91,7 +92,7 @@ Your keys are stored only on your PC and sent only to that service.
 1. Go to **[AeroDataBox on RapidAPI](https://rapidapi.com/aedbx-aedbx/api/aerodatabox)** and **Sign Up** (free; Google or GitHub login works).
 2. Open the **Pricing** tab and **Subscribe** to the **Basic** plan (free). Check the monthly quota shown there.
 3. Go back to the **Endpoints** tab. In the code panel on the right, copy the value of **`X-RapidAPI-Key`**.
-4. In Being a Pilot: **Settings → AeroDataBox key (RapidAPI)**, paste it.
+4. In Being a Pilot: **Settings → AeroDataBox key (RapidAPI)**, paste it and press **Save** (the line below shows *AeroDataBox ✓*).
 5. Open **Flights & schedules**: real departures appear. Settings also shows how many requests you used this month from this PC.
 
 If the app says *"AeroDataBox key invalid or not subscribed to the API"*, the key is right but the Basic plan
@@ -104,7 +105,7 @@ subscription (step 2) is missing.
 3. In the **API client** section, create a new client. You get a **`client_id`** and a **`client_secret`**
    (you can also download them as `credentials.json`). Keep the secret private.
 4. In Being a Pilot: **Settings → OpenSky Network · client_id** and **client_secret**, paste both,
-   then press **Test OpenSky**: you should see *"OpenSky credentials valid"*.
+   press **Save**, then **Test OpenSky**: you should see *"OpenSky credentials valid"*.
 
 Since March 2026 OpenSky only accepts these API client credentials: your website username and password won't work here.
 Use is subject to [OpenSky's terms of use](https://opensky-network.org/about/terms-of-use).
@@ -113,7 +114,7 @@ Use is subject to [OpenSky's terms of use](https://opensky-network.org/about/ter
 
 With your **SimBrief Pilot ID**, route, flight level, weights, passengers, cargo and fuel are imported automatically.
 Find it on **[simbrief.com](https://www.simbrief.com)** → *Account Settings* → **Pilot ID** (a number),
-then paste it in **Settings → SimBrief Pilot ID (or username)**.
+then paste it in **Settings → SimBrief Pilot ID (or username)** and press **Save**.
 
 ### Other settings
 
@@ -123,16 +124,18 @@ Units (kg/lb, fuel in kg/lb/litres, hPa/inHg), event probability and language ar
 
 1. **Flights & schedules**: pick a real departure from your airport.
 2. **Briefing**: *Generate plan with SimBrief* opens SimBrief pre-filled. Press *Generate Flight* there: the app imports the OFP by itself.
-3. **Start flight**: tracking begins when you leave the gate (engines on, brakes released).
+3. **Start flight**: with the aircraft parked at the departure airport the flight starts by itself at the gate
+   (boarding, with GSX if you use it). Stands without pushback are fine: just taxi out forward.
 4. **In flight**: an event may come up. Choose what to do; if it needs an action, the app checks it in the sim.
-5. **At the gate**: parking brake set or engines off, and the flight is scored.
+5. **At the gate**: parking brake set **and** all engines off, and the flight is scored.
 
 Hours, reputation and checks move you up the ranks and open applications to larger airlines.
 
 ## MSFS toolbar panel and widget
 
 - **In MSFS 2024**: open *Being a Pilot* from the toolbar. Flight status, events with their choices,
-  countdown, load, fuel, METAR/TAF. Install or update it any time from **Simulator → Install or update the MSFS 2024 panel**.
+  countdown, load, fuel, METAR/TAF. Install or update it any time from **Simulator → Install or update the MSFS 2024 panel**,
+  or check and reinstall it from **Settings → MSFS 2024 panel**.
   If you don't see the icon, check the toolbar settings wheel; MSFS shows about 13 icons at most.
 - **On a second monitor**: **View → Widget window** (F9), always on top.
 
@@ -161,7 +164,7 @@ The app checks for new versions at start-up, downloads them in the background an
 | *"The Being a Pilot bridge is already running"* | Close the black window of the old `Avvia Being a Pilot.bat`, then press **Retry**. |
 | The app doesn't see MSFS | Start the flight and wait at the gate for a few seconds. Check the status at the top right; **Simulator** page shows details. |
 | No toolbar icon in MSFS 2024 | Restart the flight (panels load at flight start). Check the toolbar settings wheel. With many add-ons in Community, try with fewer. |
-| Panel installation failed | Close MSFS and retry from **Simulator → Install or update the MSFS 2024 panel**. |
+| Panel installation failed | Close MSFS and retry from **Settings → MSFS 2024 panel → Reinstall** (or **Simulator → Install or update the MSFS 2024 panel**). |
 | No real schedules | Add an AeroDataBox key or OpenSky credentials: see [Real schedules](#real-schedules-get-your-free-api-keys). |
 | SmartScreen blocks the installer | **More info → Run anyway**. |
 
@@ -178,9 +181,11 @@ Search existing issues first and add a 👍 to the ones you care about: it's how
 ## Privacy
 
 - No account, no tracking. Career and flights stay on your PC.
-- Your AeroDataBox key, OpenSky credentials and SimBrief ID are stored locally and sent only to those services.
+- Your AeroDataBox key, OpenSky credentials, FAA NOTAM keys and SimBrief ID are stored locally and sent only to those services.
 - The app contacts public services for data: aviationweather.gov (weather), SimBrief, AeroDataBox,
-  OpenSky Network, OurAirports (airports and runways), VATSIM and IVAO (online ATC), GitHub (updates).
+  OpenSky Network, adsbdb (aircraft types for OpenSky flights), FAA NOTAM API (only with your keys),
+  OurAirports (airports and runways), VATSIM and IVAO (online ATC), GitHub (updates).
+- The Performance monitor reads your PC's load and your MSFS settings file locally; nothing is sent anywhere.
 
 ## License
 
@@ -198,5 +203,6 @@ For permissions, open an issue.
 
 ---
 
-Being a Pilot is an independent project, not affiliated with Microsoft, Asobo, SimBrief, VATSIM or IVAO.
+Being a Pilot is an independent project, not affiliated with or endorsed by Microsoft, Asobo Studio, Navigraph/SimBrief,
+VATSIM, IVAO or any airline. All trademarks belong to their respective owners.
 The source code is private; this repository hosts releases, bug reports and requests.
