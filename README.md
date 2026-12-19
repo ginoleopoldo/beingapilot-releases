@@ -2,7 +2,7 @@
 
 *From First Officer to Captain, one real flight at a time.*
 
-An airline pilot career for **Microsoft Flight Simulator 2020 / 2024**, passenger and cargo.
+An airline pilot career for **Microsoft Flight Simulator 2020 / 2024** and **X-Plane 12**, for passenger and cargo flights.
 Real airlines with their ATC callsigns, real schedules and routes, SimBrief briefing, live weather,
 in-flight events verified against the simulator, a logbook and a career that grows with you.
 
@@ -46,9 +46,10 @@ in-flight events verified against the simulator, a logbook and a career that gro
 ## Requirements
 
 - Windows 10 or 11, 64-bit.
-- Microsoft Flight Simulator 2020 or 2024 (Microsoft Store or Steam). The in-sim toolbar panel is for MSFS 2024.
+- One supported simulator: Microsoft Flight Simulator 2020 or 2024 (Microsoft Store or Steam), or X-Plane 12.1.1 or later.
 - Internet connection for schedules, weather and SimBrief.
-- Nothing else to install: no FSUIPC, the app talks to MSFS through SimConnect.
+- No extra simulator plugin is needed: MSFS uses SimConnect, and X-Plane uses its built-in Web API and UDP telemetry.
+- The in-sim toolbar panel is for MSFS 2024 only. GSX Pro is an optional MSFS integration. Neither is available in X-Plane; use the desktop widget instead.
 
 ## Install
 
@@ -68,7 +69,8 @@ the app from an iPad or another PC; otherwise you can cancel.
    You can do it later from **File → Import data from the .bat version**.
 2. **MSFS 2024 installed?** The app offers to add its toolbar panel to your Community folder.
 3. Create your pilot, choose airline or freelance, pick your first airline.
-4. Start MSFS and load your aircraft at the gate. The connection status is shown at the top right of the app.
+4. Start your simulator and load your aircraft at the gate. Check the connection at the top right of the app or open **Simulator** for details.
+   In X-Plane, leave **Settings → Network → Disable Incoming Traffic** switched off.
 
 No sim at hand? Try everything with **Demo flight** in the briefing.
 
@@ -144,7 +146,7 @@ The app must stay open while you fly: it runs the flight logic.
 ## iPad, tablet or second PC
 
 **Simulator → Open the app on an iPad or another PC** shows the address to type in the device's browser
-(same Wi-Fi). The PC running MSFS remains the one in control.
+(same Wi-Fi). The PC running Being a Pilot remains the one in control.
 
 ## Updates
 
@@ -162,7 +164,7 @@ The app checks for new versions at start-up, downloads them in the background an
 | Problem | Try this |
 |---|---|
 | *"The Being a Pilot bridge is already running"* | Close the black window of the old `Avvia Being a Pilot.bat`, then press **Retry**. |
-| The app doesn't see MSFS | Start the flight and wait at the gate for a few seconds. Check the status at the top right; **Simulator** page shows details. |
+| The app doesn't see the simulator | Start the flight and wait at the gate for a few seconds, then check **Simulator**. In X-Plane 12.1.1 or later, make sure **Settings → Network → Disable Incoming Traffic** is off. |
 | No toolbar icon in MSFS 2024 | Restart the flight (panels load at flight start). Check the toolbar settings wheel. With many add-ons in Community, try with fewer. |
 | Panel installation failed | Close MSFS and retry from **Settings → MSFS 2024 panel → Reinstall** (or **Simulator → Install or update the MSFS 2024 panel**). |
 | No real schedules | Add an AeroDataBox key or OpenSky credentials: see [Real schedules](#real-schedules-get-your-free-api-keys). |
