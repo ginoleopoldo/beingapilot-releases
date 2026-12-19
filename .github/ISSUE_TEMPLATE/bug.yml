@@ -13,14 +13,14 @@ body:
     id: sim
     attributes:
       label: Simulator
-      options: [MSFS 2024, MSFS 2020, Not relevant]
+      options: [MSFS 2024, MSFS 2020, X-Plane 12, Not relevant]
     validations:
       required: true
   - type: input
     id: aircraft
     attributes:
       label: Aircraft and add-ons
-      description: e.g. Fenix A320, GSX Pro, flying on VATSIM
+      description: e.g. Fenix A320, GSX Pro, flying on VATSIM. For X-Plane, include the exact simulator version.
   - type: textarea
     id: what
     attributes:
