@@ -1,16 +1,21 @@
 # Being a Pilot
 
-*From First Officer to Captain, one real flight at a time.*
+Fly for an airline, choose your own routes as a freelance pilot, or practise a specific manoeuvre in the Training Center. Being a Pilot connects to **Microsoft Flight Simulator 2020, Microsoft Flight Simulator 2024 and X-Plane 12** on Windows.
 
-An airline pilot career for **Microsoft Flight Simulator 2020 / 2024** and **X-Plane 12**, for passenger and cargo flights.
-Real airlines with their ATC callsigns, real schedules and routes, SimBrief briefing, live weather,
-in-flight events verified against the simulator, a logbook and a career that grows with you.
+Plan a passenger or cargo flight with SimBrief, respond to unexpected events and review your performance after parking. In airline mode, each flight helps you build a career from Junior First Officer to Captain.
 
-*La guida è in inglese. Richieste e segnalazioni si possono scrivere anche in italiano.*
+**[Download for Windows](https://github.com/ginoleopoldo/beingapilot-releases/releases/latest)** · [Release 0.2.0](https://github.com/ginoleopoldo/beingapilot-releases/releases/tag/v0.2.0) · [Report a bug](https://github.com/ginoleopoldo/beingapilot-releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/ginoleopoldo/beingapilot-releases/issues/new?template=request.yml)
 
-**[⬇ Download the latest version](../../releases/latest)** · [Report a bug](../../issues/new?template=bug.yml) · [Send a request](../../issues/new?template=request.yml)
+Free for personal use · Windows 10/11 (64-bit) · For flight simulation only
 
----
+*L’app è disponibile anche in italiano. Puoi inviare segnalazioni e suggerimenti in italiano.*
+
+## Quick start
+
+1. Open the [latest release](https://github.com/ginoleopoldo/beingapilot-releases/releases/latest) and expand **Assets**. Download the file named `BeingAPilot-Setup-x.y.z.exe`, where `x.y.z` is the version number. The source archives do not contain the app.
+2. [Install the app](#install) and create your pilot. Choose **Freelance** if you want to pick a route without joining an airline.
+3. For a first look without a simulator, open **Briefing → Demo flight**. You can skip the schedule API keys for now.
+4. For a live flight, load your aircraft at the departure gate, check **Simulator** for a connection and follow [How a flight works](#how-a-flight-works). For a standalone exercise, open the [Training Center](#training-center).
 
 ## Contents
 
@@ -20,6 +25,8 @@ in-flight events verified against the simulator, a logbook and a career that gro
 - [First launch](#first-launch)
 - [Real schedules: get your free API keys](#real-schedules-get-your-free-api-keys)
 - [How a flight works](#how-a-flight-works)
+- [Type ratings](#type-ratings)
+- [Training Center](#training-center)
 - [In-sim panel and widget](#in-sim-panel-and-widget)
 - [iPad, tablet or second PC](#ipad-tablet-or-second-pc)
 - [Updates](#updates)
@@ -31,17 +38,18 @@ in-flight events verified against the simulator, a logbook and a career that gro
 
 ## What you get
 
-| | |
+| Feature | How it works |
 |---|---|
 | **Two careers** | *Airline pilot*: get hired, fly your airline's routes, pass checks, climb from Junior First Officer to Captain and apply to bigger airlines. *Freelance*: any airport, any real flight, any airline. |
-| **Real flights** | 1,070 airlines and 581 airports, real departures and arrivals, the aircraft actually operating the route shown as *recommended*. Fly whatever aircraft you like. |
+| **Real flights** | Choose passenger or cargo routes. When schedule data includes an aircraft type, the app recommends it. You can still fly another aircraft. |
 | **Briefing** | SimBrief flight plan pre-filled in one click and imported automatically. METAR/TAF, NOTAM, gate. |
 | **Weather & ATC finder** | Airports ranked by how challenging their weather is right now (wind, gusts, low visibility, storms, snow), with online VATSIM and IVAO controllers. |
-| **Events** | At most two per flight, each resolved within 30 minutes: cabin, ground ops, cargo, weather, airspace. Your choices are checked in the sim (descend, divert, hold, slow down…). No technical failures of the aircraft. |
+| **Training Center** | Practise 36 scenarios independently of your career, including rejected take-offs, single-engine approaches and go-arounds. [See how exercises are assessed](#training-center). |
+| **Events** | At most two per flight, each resolved within 30 minutes: cabin, ground ops, cargo, weather, airspace. Your choices are checked in the sim (descend, divert, hold, slow down…). Career events do not trigger aircraft failures. |
 | **Scoring** | By the rules of the country you're flying over (FAA, Transport Canada, EASA, ICAO): speed limits, stabilised approach, lights, fuel reserve, landing rate, touchdown zone and centreline. |
 | **Performance monitor** | What limits your PC in flight (GPU, CPU main thread, VRAM, RAM), FPS, performance by flight phase and targeted advice on which MSFS settings to change, based on your current settings. Read-only: the app never changes your sim settings. |
 | **GSX Pro** | Detected automatically. The GSX menu can appear in the app and in the in-sim panel. Optional. |
-| **In-sim window** | Toolbar panel in MSFS 2024, FlyWithLua widget in X-Plane 12: same information and same buttons (events, ATC acknowledge, waits, early slot, end flight, diversion). |
+| **In-sim window** | Toolbar panel in MSFS 2024, FlyWithLua widget in X-Plane 12: both provide access to app actions (events, ATC acknowledge, waits, early slot, end flight, diversion). |
 | **Languages** | English, Italiano, Français, Deutsch, Español. |
 
 ## Requirements
@@ -55,10 +63,9 @@ in-flight events verified against the simulator, a logbook and a career that gro
 
 ## Install
 
-1. Download `BeingAPilot-Setup-x.y.z.exe` from the [latest release](../../releases/latest).
+1. Download `BeingAPilot-Setup-x.y.z.exe` from the [latest release](https://github.com/ginoleopoldo/beingapilot-releases/releases/latest).
 2. Run it. No administrator rights needed; you can choose the folder.
-3. **Windows SmartScreen** may say *"Windows protected your PC"* because the installer is not code-signed yet.
-   Click **More info → Run anyway**.
+3. If Windows displays a SmartScreen warning, check that you downloaded the installer from the [official releases page](https://github.com/ginoleopoldo/beingapilot-releases/releases). If you are unsure about the file, cancel the installation.
 4. Open **Being a Pilot** from the desktop or the Start menu.
 
 The first time, Windows may ask to allow network access. Allow it on *private networks* if you want to use
@@ -70,11 +77,11 @@ the app from an iPad or another PC; otherwise you can cancel.
    point it to that folder. Career, backups and recorded flights are copied; the old folder is left untouched.
    You can do it later from **File → Import data from the .bat version**.
 2. **MSFS 2024 installed?** The app offers to add its toolbar panel to your Community folder.
-3. Create your pilot, choose airline or freelance, pick your first airline.
+3. Create your pilot. Choose **Airline** and pick your first airline, or choose **Freelance**.
 4. Start your simulator and load your aircraft at the gate. Check the connection at the top right of the app or open **Simulator** for details.
    In X-Plane, leave **Settings → Network → Disable Incoming Traffic** switched off.
 
-No sim at hand? Try everything with **Demo flight** in the briefing.
+You can explore the briefing with **Demo flight** before connecting your simulator.
 
 ## Real schedules: get your free API keys
 
@@ -99,8 +106,7 @@ Your keys are stored only on your PC and sent only to that service.
 4. In Being a Pilot: **Settings → AeroDataBox key (RapidAPI)**, paste it and press **Save** (the line below shows *AeroDataBox ✓*).
 5. Open **Flights & schedules**: real departures appear. Settings also shows how many requests you used this month from this PC.
 
-If the app says *"AeroDataBox key invalid or not subscribed to the API"*, the key is right but the Basic plan
-subscription (step 2) is missing.
+If the app says *"AeroDataBox key invalid or not subscribed to the API"*, check both the key and your subscription to the API.
 
 ### OpenSky Network
 
@@ -135,6 +141,28 @@ Units (kg/lb, fuel in kg/lb/litres, hPa/inHg), event probability and language ar
 
 Hours, reputation and checks move you up the ranks and open applications to larger airlines.
 
+## Type ratings
+
+In version 0.2.0, you earn a type rating by completing **five consecutive clean flights on the same aircraft type**. The app checks items such as take-off configuration, approach stability and touchdown quality. You can fly other types while working towards a rating. Each type has its own progress.
+
+While you are under supervision on a type, flights on it neither increase nor decrease your reputation. When you import an older profile, the app can credit an existing type with at least 15 logged hours during the one-time migration. New pilots follow the five-flight rule.
+
+## Training Center
+
+Version 0.2.0 includes **36 simulator exercises**. Training sessions leave your career, logbook, reputation and flight statistics unchanged. They have no real-world qualification or certification value.
+
+1. Choose a scenario and read the briefing. It explains the objective, starting conditions and what to prepare in your simulator.
+2. For each take-off roll from a standing start, **enter and confirm V1 manually**. The app never suggests a value, imports it from SimBrief or reuses a previous entry.
+3. Select **Arm exercise** to start recording telemetry. For ground starts, the exercise begins when the app detects the take-off roll. If the scenario calls for a failure, **trigger it yourself** in the simulator or aircraft add-on at the point described in the briefing.
+4. Review the debrief. A criterion with insufficient telemetry is marked as unavailable.
+
+| Scenarios | Assessment |
+|---|---|
+| T01 · Low Speed RTO, T02 · High Speed RTO, T03 · V1 Cut | Automatic **PASS/FAIL** with a reason |
+| T04–T36 | End the exercise manually. These are ungraded practice sessions. |
+
+You can arm a prepared exercise in the app, in the browser or tablet widget, or in the X-Plane FlyWithLua widget. The MSFS toolbar panel does not include training controls.
+
 ## In-sim panel and widget
 
 - **In MSFS 2024**: open *Being a Pilot* from the toolbar. Flight status, events with their choices,
@@ -142,9 +170,9 @@ Hours, reputation and checks move you up the ranks and open applications to larg
   or check and reinstall it from **Settings → MSFS 2024 panel**.
   If you don't see the icon, check the toolbar settings wheel; MSFS shows about 13 icons at most.
 - **In X-Plane 12**: install the free **[FlyWithLua NG+](https://forums.x-plane.org/index.php?/files/file/82888-flywithlua-ng-next-generation-plus-edition-for-x-plane-12-win-lin-mac/)**,
-  download `BeingAPilot-XPlane-FlyWithLua.zip` from the [latest release](../../releases/latest) and copy `BeingAPilot.lua`
+  download `BeingAPilot-XPlane-FlyWithLua.zip` from the [latest release](https://github.com/ginoleopoldo/beingapilot-releases/releases/latest) and copy `BeingAPilot.lua`
   into `X-Plane 12/Resources/plugins/FlyWithLua/Scripts/`. Open it from **Plugins → FlyWithLua → FlyWithLua Macros → Being a Pilot: widget**,
-  or assign a key to the command `BeingAPilot/widget_toggle`. Same information and buttons as the MSFS panel; no GSX.
+  or assign a key to the command `BeingAPilot/widget_toggle`. The widget supports training controls. GSX is available only in MSFS.
 - **On a second monitor**: **View → Widget window** (F9), always on top.
 
 The app must stay open while you fly: it runs the flight logic.
@@ -175,14 +203,14 @@ The app checks for new versions at start-up, downloads them in the background an
 | Panel installation failed | Close MSFS and retry from **Settings → MSFS 2024 panel → Reinstall** (or **Simulator → Install or update the MSFS 2024 panel**). |
 | No real schedules | Add an AeroDataBox key or OpenSky credentials: see [Real schedules](#real-schedules-get-your-free-api-keys). |
 | No Being a Pilot widget in X-Plane | Check that FlyWithLua NG+ is installed and `BeingAPilot.lua` is in `FlyWithLua/Scripts`. Look for errors in `X-Plane 12/Log.txt` or in `Scripts (Quarantine)`. |
-| SmartScreen blocks the installer | **More info → Run anyway**. |
+| Windows displays a SmartScreen warning | Check the installer source as described under [Install](#install). |
 
 ## Bugs and requests
 
-Use **[Issues](../../issues/new/choose)**:
+Use **[Issues](https://github.com/ginoleopoldo/beingapilot-releases/issues/new/choose)**:
 
 - **Bug**: something doesn't work. The in-app *Report a problem* button saves a report file
-  (in the data folder, `beta-reports`): attach it, it helps a lot.
+  (in the data folder, `beta-reports`): review it for personal information and remove any credentials before attaching it to a public issue.
 - **Request**: an idea, an airline, an airport, an improvement.
 
 Search existing issues first and add a 👍 to the ones you care about: it's how requests get prioritised.
