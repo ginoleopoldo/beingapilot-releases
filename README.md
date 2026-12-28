@@ -4,7 +4,7 @@ Fly for an airline, choose your own routes as a freelance pilot, or practise a s
 
 Plan a passenger or cargo flight with SimBrief, respond to unexpected events and review your performance after parking. In airline mode, each flight helps you build a career from Junior First Officer to Captain.
 
-**[Download for Windows](https://github.com/ginoleopoldo/beingapilot-releases/releases/latest)** · [Release 0.2.0](https://github.com/ginoleopoldo/beingapilot-releases/releases/tag/v0.2.0) · [Report a bug](https://github.com/ginoleopoldo/beingapilot-releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/ginoleopoldo/beingapilot-releases/issues/new?template=request.yml)
+**[Download for Windows](https://github.com/ginoleopoldo/beingapilot-releases/releases/latest)** · [What's new](https://github.com/ginoleopoldo/beingapilot-releases/releases/latest) · [Report a bug](https://github.com/ginoleopoldo/beingapilot-releases/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/ginoleopoldo/beingapilot-releases/issues/new?template=request.yml)
 
 Free for personal use · Windows 10/11 (64-bit) · For flight simulation only
 
@@ -25,6 +25,7 @@ Free for personal use · Windows 10/11 (64-bit) · For flight simulation only
 - [First launch](#first-launch)
 - [Real schedules: get your free API keys](#real-schedules-get-your-free-api-keys)
 - [How a flight works](#how-a-flight-works)
+- [Start-up and departure times](#start-up-and-departure-times)
 - [Type ratings](#type-ratings)
 - [Training Center](#training-center)
 - [In-sim panel and widget](#in-sim-panel-and-widget)
@@ -44,8 +45,9 @@ Free for personal use · Windows 10/11 (64-bit) · For flight simulation only
 | **Real flights** | Choose passenger or cargo routes. When schedule data includes an aircraft type, the app recommends it. You can still fly another aircraft. |
 | **Briefing** | SimBrief flight plan pre-filled in one click and imported automatically. METAR/TAF, NOTAM, gate. |
 | **Weather & ATC finder** | Airports ranked by how challenging their weather is right now (wind, gusts, low visibility, storms, snow), with online VATSIM and IVAO controllers. |
-| **Training Center** | Practise 36 scenarios independently of your career, including rejected take-offs, single-engine approaches and go-arounds. [See how exercises are assessed](#training-center). |
+| **Training Center** | Practise 36 scenarios independently of your career, including rejected take-offs, single-engine approaches and go-arounds. All 36 are assessed automatically. [See how exercises are assessed](#training-center). |
 | **Events** | At most two per flight, each resolved within 30 minutes: cabin, ground ops, cargo, weather, airspace. Your choices are checked in the sim (descend, divert, hold, slow down…). Career events do not trigger aircraft failures. |
+| **Start-up times** | Offline, your departure time depends on the aircraft type and on when you are at the gate with the simulator loaded. At 65 A-CDM airports, including Frankfurt, Heathrow and Singapore, you also get a start-up time. [See how it works](#start-up-and-departure-times). |
 | **Scoring** | By the rules of the country you're flying over (FAA, Transport Canada, EASA, ICAO): speed limits, stabilised approach, lights, fuel reserve, landing rate, touchdown zone and centreline. |
 | **Performance monitor** | What limits your PC in flight (GPU, CPU main thread, VRAM, RAM), FPS, performance by flight phase and targeted advice on which MSFS settings to change, based on your current settings. Read-only: the app never changes your sim settings. |
 | **GSX Pro** | Detected automatically. The GSX menu can appear in the app and in the in-sim panel. Optional. |
@@ -141,25 +143,36 @@ Units (kg/lb, fuel in kg/lb/litres, hPa/inHg), event probability and language ar
 
 Hours, reputation and checks move you up the ranks and open applications to larger airlines.
 
+## Start-up and departure times
+
+When you fly offline, the app works out your departure time from the aircraft type and from when you are at the gate with the simulator loaded and the engines off. It does not use the SimBrief departure time.
+
+- **At 65 A-CDM airports** (Frankfurt, Heathrow, Paris, Istanbul, Singapore, Hong Kong, Sydney, Toronto, Doha, Delhi and others), you say when you will be ready (**TOBT**). The airport assigns your start-up time (**TSAT**), and you request start-up within ±5 minutes of it (±2 in Doha and Abu Dhabi).
+- **At other airports**, request start-up when you are ready.
+
+When you fly online on VATSIM or IVAO, follow the controllers instead.
+
 ## Type ratings
 
-In version 0.2.0, you earn a type rating by completing **five consecutive clean flights on the same aircraft type**. The app checks items such as take-off configuration, approach stability and touchdown quality. You can fly other types while working towards a rating. Each type has its own progress.
+You earn a type rating by completing **five consecutive clean flights on the same aircraft type**. The app checks items such as take-off configuration, approach stability and touchdown quality. You can fly other types while working towards a rating. Each type has its own progress.
 
 While you are under supervision on a type, flights on it neither increase nor decrease your reputation. When you import an older profile, the app can credit an existing type with at least 15 logged hours during the one-time migration. New pilots follow the five-flight rule.
 
 ## Training Center
 
-Version 0.2.0 includes **36 simulator exercises**. Training sessions leave your career, logbook, reputation and flight statistics unchanged. They have no real-world qualification or certification value.
+The app includes **36 simulator exercises**, all assessed automatically. Training sessions leave your career, logbook, reputation and flight statistics unchanged. They have no real-world qualification or certification value.
 
 1. Choose a scenario and read the briefing. It explains the objective, starting conditions and what to prepare in your simulator.
 2. For each take-off roll from a standing start, **enter and confirm V1 manually**. The app never suggests a value, imports it from SimBrief or reuses a previous entry.
 3. Select **Arm exercise** to start recording telemetry. For ground starts, the exercise begins when the app detects the take-off roll. If the scenario calls for a failure, **trigger it yourself** in the simulator or aircraft add-on at the point described in the briefing.
-4. Review the debrief. A criterion with insufficient telemetry is marked as unavailable.
+4. Some warnings are not reported by every simulator or aircraft, such as windshear or a TCAS RA in MSFS. Mark them with one tap when they occur.
+5. Review the debrief. The criteria are shown before you start, and each one is explained in the result.
 
-| Scenarios | Assessment |
+| Result | Meaning |
 |---|---|
-| T01 · Low Speed RTO, T02 · High Speed RTO, T03 · V1 Cut | Automatic **PASS/FAIL** with a reason |
-| T04–T36 | End the exercise manually. These are ungraded practice sessions. |
+| **PASS** / **FAIL** | The exercise was assessed against its criteria, with a reason. |
+| **TO REVIEW** | Your aircraft does not report a value needed for the assessment. |
+| **INVALID** | The exercise could not be assessed, for example because its starting conditions were not met. |
 
 You can arm a prepared exercise in the app, in the browser or tablet widget, or in the X-Plane FlyWithLua widget. The MSFS toolbar panel does not include training controls.
 
@@ -174,10 +187,16 @@ You can arm a prepared exercise in the app, in the browser or tablet widget, or 
   into `X-Plane 12/Resources/plugins/FlyWithLua/Scripts/`. Open it from **Plugins → FlyWithLua → FlyWithLua Macros → Being a Pilot: widget**,
   or assign a key to the command `BeingAPilot/widget_toggle`. The widget supports training controls. GSX is available only in MSFS.
 - **On a second monitor**: **View → Widget window** (F9), always on top.
+- **On an iPad or iPhone**: open the flight widget with a QR code. See [iPad, tablet or second PC](#ipad-tablet-or-second-pc).
+
+The browser widget also has an **ATC** tab with the VATSIM and IVAO controllers online and their frequencies, for your
+airports and the centres along your route. It is not shown in the in-sim windows.
 
 The app must stay open while you fly: it runs the flight logic.
 
 ## iPad, tablet or second PC
+
+Click the **iPad / iPhone** box in the sidebar and scan the QR code (same Wi-Fi). Choose whether it opens the **flight widget** or the **full app**.
 
 **Simulator → Open the app on an iPad or another PC** shows the address to type in the device's browser
 (same Wi-Fi). The PC running Being a Pilot remains the one in control.
@@ -220,7 +239,7 @@ Search existing issues first and add a 👍 to the ones you care about: it's how
 - No account, no tracking. Career and flights stay on your PC.
 - Your AeroDataBox key, OpenSky credentials and SimBrief ID are stored locally and sent only to those services.
 - The app contacts public services for data: aviationweather.gov (weather), SimBrief, AeroDataBox,
-  OpenSky Network, adsbdb (aircraft types for OpenSky flights), OurAirports (airports and runways), VATSIM and IVAO (online ATC), GitHub (updates).
+  OpenSky Network, adsbdb (aircraft types for OpenSky flights), OurAirports (airports and runways), VATSIM and IVAO (online ATC), [VATSpy Data Project](https://github.com/vatsimnetwork/vatspy-data-project) by VATSIM (airspace boundaries, CC BY-SA 4.0), GitHub (updates).
 - The Performance monitor reads your PC's load and your MSFS settings file locally; nothing is sent anywhere.
 
 ## License
